@@ -16,7 +16,7 @@ from PIL import Image, ImageFilter, ImageOps, UnidentifiedImageError
 
 # --- DATOS DE COBRO (CAMBIA SOLO TU NÚMERO DE YAPE EN LA LÍNEA SIGUIENTE) ---
 NUMERO_YAPE = "921841343"
-TITULAR_YAPE = "Nick Cierto"
+TITULAR_YAPE = "Nick C."
 PRECIO_SOLES = "S/ 2.00"
 
 # CONFIGURACIÓN DE LA PÁGINA
